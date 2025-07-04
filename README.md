@@ -1,6 +1,5 @@
 # uChat
-**uChat** is a simple, Chrome Extension that lets you ask questions about the content of any YouTube video.
----
+uChat is a simple, Chrome Extension that lets you ask questions about the content of any YouTube video.
 
 ### Project Structure
 
