@@ -3,18 +3,20 @@ uChat is a simple, Chrome Extension that lets you ask questions about the conten
 
 ### Project Structure
 
-├── backend/ # FastAPI backend for transcript fetching & RAG
-│ ├── main.py
-│ ├── rag_pipeline.py
-│ ├── transcript_fetcher.py
-│ └── init.py
-├── frontend/ # Chrome Extension
-│ ├── popup.html
-│ ├── popup.js
-│ ├── manifest.json
-│ └── style.css
-├── requirements.txt # Python dependencies for backend
+```
+├── backend/                # FastAPI backend for transcript fetching & RAG
+│   ├── main.py
+│   ├── rag_pipeline.py
+│   ├── transcript_fetcher.py
+│   └── __init__.py
+├── frontend/               # Chrome Extension
+│   ├── popup.html
+│   ├── popup.js
+│   ├── manifest.json
+│   └── style.css
+├── requirements.txt        # Python dependencies for backend
 ├── .gitignore
+```
 
 ### Features
 
