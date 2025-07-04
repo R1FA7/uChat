@@ -1,7 +1,6 @@
 # Core Web API
 fastapi
 uvicorn[standard]
-python-multipart
 
 # YouTube Transcript
 youtube-transcript-api
@@ -17,8 +16,5 @@ sentence-transformers
 faiss-cpu
 
 # Misc
-httpx
 pydantic
 python-dotenv
-chromadb
-tiktoken
