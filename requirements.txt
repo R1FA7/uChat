@@ -1,0 +1,22 @@
+# Core Web API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# YouTube Transcript
+youtube-transcript-api
+
+# LangChain Core
+langchain
+
+# Embeddings
+sentence-transformers
+
+# Vector Search
+faiss-cpu
+
+# Misc
+httpx
+pydantic
+python-dotenv
+chromadb
