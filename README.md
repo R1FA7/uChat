@@ -5,7 +5,6 @@ uChat is a simple, Chrome Extension that lets you ask questions about the conten
 
 ```
 ├── backend/                # FastAPI backend for transcript fetching & RAG
-│   ├── main.py
 │   ├── rag_pipeline.py
 │   ├── transcript_fetcher.py
 │   └── __init__.py
@@ -16,6 +15,7 @@ uChat is a simple, Chrome Extension that lets you ask questions about the conten
 │   └── style.css
 ├── requirements.txt        # Python dependencies for backend
 ├── .gitignore
+|── main.py
 ```
 
 ### Features
@@ -50,7 +50,7 @@ uvicorn backend.main:app --reload --port 5000
 ```
 7. Now to chat with any English video open Chrome and go to: chrome://extensions/
 8. Enable Developer mode
-9. Click "Load unpacked" and select the backend/ folder
+9. Click "Load unpacked" and select the frontend/ folder
 10. Pin the extension to the toolbar
 11. Open any YouTube video
 12. Click the extension icon, ask your questions
