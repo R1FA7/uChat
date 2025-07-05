@@ -2,8 +2,8 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
 
-from transcript_fetcher import get_transcript
-from rag_pipeline import build_rag_pipeline
+from backend.transcript_fetcher import get_transcript
+from backend.rag_pipeline import build_rag_pipeline
 
 app = FastAPI()
 
