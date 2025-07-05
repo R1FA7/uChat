@@ -18,6 +18,10 @@ uChat is a simple, Chrome Extension that lets you ask questions about the conten
 |── main.py
 ```
 
+![image](https://github.com/user-attachments/assets/c52b9b89-5995-46e2-a582-f6c32e3cc1fc) ![image](https://github.com/user-attachments/assets/504e6442-f757-420e-948b-92f88b5ac5a5)
+
+
+
 ### Features
 
 * Ask questions about any YouTube video directly from your browser
