@@ -2,8 +2,8 @@ from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings, ChatOpenAI
 from langchain_community.vectorstores import FAISS
 from langchain_core.prompts import PromptTemplate
-#from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_community.embeddings import HuggingFaceEmbeddings
+from langchain_huggingface import HuggingFaceEmbeddings
+#from langchain_community.embeddings import HuggingFaceEmbeddings
 
 from langchain_core.runnables import RunnableParallel, RunnablePassthrough, RunnableLambda
 from langchain_core.output_parsers import StrOutputParser
@@ -17,7 +17,7 @@ def concat_docs(retrieved_docs):
 
 def build_rag_pipeline(text, query):
   #Text Splitting
-  splitter  = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
+  splitter  = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100)
   chunks = splitter.create_documents([text])
 
   #Emebedding
@@ -27,7 +27,7 @@ def build_rag_pipeline(text, query):
   vector_store = FAISS.from_documents(chunks, embeddings)
 
   #Retrieval
-  retriever = vector_store.as_retriever()
+  retriever = vector_store.as_retriever(search_kwargs={"k": 3})
   #return retriever.invoke(query)
 
   #concated context and question
@@ -61,6 +61,7 @@ def build_rag_pipeline(text, query):
     openai_api_key=os.environ["OPENROUTER_API_KEY"],
     openai_api_base="https://openrouter.ai/api/v1",
     model_name="openrouter/cypher-alpha:free"
+    #model_name="mistralai/mistral-7b-instruct:free"
   )
   
   #ouput format

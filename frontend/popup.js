@@ -28,7 +28,7 @@ document.getElementById("submit").addEventListener("click", async () => {
 
   try {
     answerDiv.textContent = "⏳ Thinking...";
-    const res = await fetch("https://uchat-9dfz.onrender.com/ask", {
+    const res = await fetch("http://localhost:5000/ask", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ video_id: detectedVideoId, question: question })
