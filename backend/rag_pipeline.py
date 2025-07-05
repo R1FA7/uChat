@@ -2,7 +2,8 @@ from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings, ChatOpenAI
 from langchain_community.vectorstores import FAISS
 from langchain_core.prompts import PromptTemplate
-from langchain_huggingface import HuggingFaceEmbeddings
+#from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_community.embeddings import HuggingFaceEmbeddings
 
 from langchain_core.runnables import RunnableParallel, RunnablePassthrough, RunnableLambda
 from langchain_core.output_parsers import StrOutputParser
@@ -12,8 +13,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 def concat_docs(retrieved_docs):
-  return "\n\n".join(doc.page_content for doc in retrieved_docs
-                     )
+  return "\n\n".join(doc.page_content for doc in retrieved_docs)
+
 def build_rag_pipeline(text, query):
   #Text Splitting
   splitter  = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
