@@ -50,7 +50,7 @@ pip install -r requirements.txt
 
 6. Run the API via following command which will run at: http://localhost:5000
 ```bash
-uvicorn backend.main:app --reload --port 5000
+uvicorn main:app --reload --port 5000
 ```
 7. Now to chat with any English video open Chrome and go to: chrome://extensions/
 8. Enable Developer mode
