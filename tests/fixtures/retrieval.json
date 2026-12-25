@@ -1,0 +1,98 @@
+{
+  "tokens": [
+    {
+      "text": "How long do I knead the doughs?",
+      "tokens": [
+        "long",
+        "knead",
+        "dough"
+      ]
+    },
+    {
+      "text": "Rising takes 230 degrees",
+      "tokens": [
+        "ris",
+        "tak",
+        "230",
+        "degre"
+      ]
+    },
+    {
+      "text": "রুটি কত মিনিট",
+      "tokens": [
+        "রুটি",
+        "কত",
+        "মিনিট"
+      ]
+    },
+    {
+      "text": "東京都 and 東",
+      "tokens": [
+        "東京",
+        "京都",
+        "東"
+      ]
+    },
+    {
+      "text": "class classes is",
+      "tokens": [
+        "class",
+        "class"
+      ]
+    },
+    {
+      "text": "Ｆｕｌｌ width CAFÉ",
+      "tokens": [
+        "full",
+        "width",
+        "café"
+      ]
+    }
+  ],
+  "passages": [
+    "We start with flour, water and salt, and mix the dough by hand.",
+    "Kneading builds gluten. Knead for ten minutes until the dough is smooth.",
+    "Let it rise in a warm place. Rising takes about an hour, longer if the kitchen is cold.",
+    "Preheat the oven to 230 degrees with a tray of water at the bottom for steam.",
+    "আমরা এখন রুটি ওভেনে দেব এবং ত্রিশ মিনিট অপেক্ষা করব।",
+    "Bake for thirty minutes. The crust should be deep brown."
+  ],
+  "queries": [
+    {
+      "query": "how long do I knead the dough?",
+      "order": [
+        1,
+        0
+      ]
+    },
+    {
+      "query": "what temperature is the oven",
+      "order": [
+        3
+      ]
+    },
+    {
+      "query": "রুটি কত মিনিট",
+      "order": [
+        4
+      ]
+    },
+    {
+      "query": "does it need to rise",
+      "order": [
+        2
+      ]
+    },
+    {
+      "query": "quantum physics",
+      "order": []
+    },
+    {
+      "query": "water",
+      "order": [
+        0,
+        3
+      ]
+    }
+  ]
+}

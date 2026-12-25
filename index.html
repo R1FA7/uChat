@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>uChat: ask any YouTube video a question</title>
+    <meta name="description" content="A free Chrome extension that answers questions about the YouTube video you're watching, and links every answer to the moment it was said." />
+    <link rel="canonical" href="https://r1fa7.github.io/uChat/" />
+    <meta name="theme-color" content="#dbe6e0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#182521" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://r1fa7.github.io/uChat/" />
+    <meta property="og:title" content="uChat: ask any YouTube video a question" />
+    <meta property="og:description" content="Free answers from the video you're watching, each linked to the moment it was said." />
+    <meta property="og:image" content="https://r1fa7.github.io/uChat/site/share.png" />
+    <meta property="og:image:alt" content="A question set as a yellow subtitle, above a strip that marks where the video answers it" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="frontend/icons/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="frontend/fonts/hyperlegible.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="frontend/ui/app.css" />
+    <link rel="stylesheet" href="site/site.css" />
+    <script type="module" src="site/site.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "uChat",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome 123 or later",
+        "description": "Answers questions about the YouTube video you're watching and links each answer to the moment it was said.",
+        "url": "https://r1fa7.github.io/uChat/",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body class="site">
+    <header class="site-top">
+      <a class="wordmark" href="./">uChat</a>
+      <nav aria-label="Site"><a href="#install">Install</a> <a href="https://github.com/R1FA7/uChat">Code</a></nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1>Ask the video</h1>
+        <div>
+          <p>uChat sits beside YouTube and answers questions about what you're watching. Every answer shows the time it came from, so you can press it and hear it yourself.</p>
+          <p><a class="get" href="#install">Get the extension</a></p>
+        </div>
+      </section>
+
+      <section class="demo" aria-label="Try it">
+        <div class="screen">
+          <p class="line before" aria-hidden="true"></p>
+          <p class="line now"><span>Leave a loaf on the counter for two days and it goes hard.</span></p>
+          <p class="line after" aria-hidden="true"></p>
+          <button type="button" class="play">Play the talk</button>
+        </div>
+        <div id="app"><noscript>Turn on JavaScript to try the demo.</noscript></div>
+      </section>
+      <p class="demo-note">This is the real panel, on a short talk written for this page. Ask about the fridge, or press Quiz me.</p>
+
+      <section class="uses">
+        <h2>What it's good for</h2>
+        <dl>
+          <div><dt>Finding one thing in a long video</dt><dd>Ask, or search the transcript. The strip at the top marks every moment that matches.</dd></div>
+          <div><dt>Studying from lectures</dt><dd>Study notes with times, then a five question quiz that tells you which moment to rewatch.</dd></div>
+          <div><dt>Videos in another language</dt><dd>Ask in বাংলা, हिन्दी or English about a video in any language with captions, and get the answer in yours.</dd></div>
+          <div><dt>Keeping what you learned</dt><dd>Save a chat as a file, or a transcript as text or subtitles.</dd></div>
+        </dl>
+      </section>
+
+      <section id="install" class="install">
+        <h2>Install it in Chrome, Edge or Brave</h2>
+        <ol>
+          <li><a href="https://github.com/R1FA7/uChat/archive/refs/heads/main.zip">Download uChat</a> and unzip it.</li>
+          <li>Open <code>chrome://extensions</code> and turn on Developer mode.</li>
+          <li>Press Load unpacked and choose the <code>frontend</code> folder.</li>
+          <li>Open a YouTube video and press the uChat button, or Alt+U.</li>
+          <li>Paste a free key from OpenRouter. It takes a minute and needs no card.</li>
+        </ol>
+      </section>
+
+      <section class="answers">
+        <h2>Good to know</h2>
+        <details><summary>What does it cost?</summary><p>Nothing. OpenRouter's free models allow 50 questions a day. On a computer that can run Chrome's built-in model there is no daily limit and no key.</p></details>
+        <details><summary>Where does my data go?</summary><p>Chats and transcripts stay in your browser. When you ask, the transcript and your question go to the model you chose, and free models may keep a log. With Chrome's built-in model nothing leaves your computer. uChat has no account, tracking or ads.</p></details>
+        <details><summary>Which videos work?</summary><p>Any video with captions, including automatic ones and Shorts. Live streams work once they end. For a video without captions you can paste a transcript.</p></details>
+        <details><summary>Can I use it on my phone?</summary><p>Yes. Phones can't run Chrome extensions, so run the small uChat server on your computer and open it from your phone. <a href="https://github.com/R1FA7/uChat#on-your-phone">How to set it up</a></p></details>
+        <details><summary>Can it be wrong?</summary><p>Yes, like any AI model, and automatic captions mishear names. That is why every answer links to the moment it came from.</p></details>
+      </section>
+    </main>
+  </body>
+</html>

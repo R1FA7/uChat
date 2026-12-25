@@ -1,38 +1,8 @@
-from fastapi import FastAPI
-from pydantic import BaseModel
-from fastapi.middleware.cors import CORSMiddleware
+"""Start with: uvicorn main:app --port 5000"""
 
-from backend.transcript_fetcher import get_transcript
-from backend.rag_pipeline import build_rag_pipeline
+import logging
 
-app = FastAPI()
+from backend.app import create_app
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],  
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
-
-class QueryRequest(BaseModel):
-  video_id: str 
-  question: str
-
-
-@app.post("/ask")
-def ask_question(request: QueryRequest):
-    print(f"Received request: {request}")
-
-    transcript = get_transcript(request.video_id)
-    if transcript.startswith("Error:"):
-        return {"error": transcript}
-
-    try:
-        answer = build_rag_pipeline(transcript, request.question)
-        print(f"Final Answer: {answer}")
-        return {"answer": answer}
-    except Exception as e:
-        print(f"Error during RAG pipeline: {e}")
-        return {"error": str(e)}
-
+logging.basicConfig(level=logging.INFO)
+app = create_app()

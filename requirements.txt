@@ -1,20 +1,6 @@
-# Core Web API
-fastapi
-uvicorn[standard]
-
-# YouTube Transcript
-youtube-transcript-api
-
-# LangChain Core
-langchain
-langchain-community
-langchain-openai
-# Embeddings
-sentence-transformers
-
-# Vector Search
-faiss-cpu
-
-# Misc
-pydantic
-python-dotenv
+fastapi>=0.168,<1
+uvicorn>=0.55,<1
+youtube-transcript-api>=1.2.6,<2
+httpx2>=2.13,<3
+pydantic>=2.9,<3
+python-dotenv>=1.2,<2

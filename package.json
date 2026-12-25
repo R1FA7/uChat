@@ -1,0 +1,12 @@
+{
+  "name": "uchat",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ask any YouTube video. The extension has no build step and no dependencies.",
+  "scripts": {
+    "test": "node --test 'tests/js/*.test.js'",
+    "zip": "cd frontend && zip -qr ../uchat-extension.zip . -x 'web*' 'platform/web.js' 'platform/demo*' 'icons/1[89]*' 'icons/512.png' 'icons/icon.svg'"
+  },
+  "engines": { "node": ">=22" }
+}

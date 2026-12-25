@@ -1,20 +1,25 @@
 # Python
 venv/
+.venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
+.pytest_cache/
+.ruff_cache/
 *.log
 
-# VS Code
-.vscode/
+# Node
+node_modules/
 
-# System files
+# Editors and systems
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
 
-# Chrome extension build artifacts
+# Packed extension
 *.zip
 *.crx
 
-# Environment
+# Secrets
 .env
